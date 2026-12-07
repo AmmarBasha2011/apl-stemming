@@ -1,0 +1,20 @@
+{
+  "name": "stemming",
+  "package": "stemming",
+  "version": "1.0.0",
+  "title": "مكتبة stemming — مكتبة stemming للغة APL للغة APL",
+  "description": "مكتبة stemming للغة APL. كلمات عربية للغة APL تلف حزمة stemming.",
+  "entry": "stemming_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "stemming"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "stemming"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-stemming"
+}
