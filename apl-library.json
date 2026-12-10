@@ -3,7 +3,7 @@
  "package": "stemming",
  "version": "1.0.0",
  "title": "مكتبة stemming للغة APL",
- "description": "مكتبة stemming للغة APL. كلمات عربية للغة APL تلف حزمة stemming.",
+ "description": "تجذيع الكلمات الإنجليزية بأسماء عربية: بورتر ولوفينز وبايس-هَسك.",
  "entry": "stemming_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
